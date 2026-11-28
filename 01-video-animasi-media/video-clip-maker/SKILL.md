@@ -1,3 +1,8 @@
+---
+name: video-clip-maker
+description: "Turn a YouTube video into short clips: download with yt-dlp, transcribe with Whisper to SRT, find the funny or interesting moments, and cut 1080p clips with FFmpeg."
+---
+
 # Video Clip Maker
 
 ## Ask for the link and the choices

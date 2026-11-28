@@ -1,3 +1,8 @@
+---
+name: makefun-variant-testing
+description: "Win more make.fun bounties: generate 5-8 variants per bounty, judge them pairwise with a written rubric, iterate within quota, and use the matching installed skill for each bounty type."
+---
+
 # Make.fun Variant Testing
 
 Win more make.fun bounties by iterating instead of firing one shot. Built 25 Nov 2026

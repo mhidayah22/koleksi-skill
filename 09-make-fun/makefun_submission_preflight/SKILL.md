@@ -1,3 +1,8 @@
+---
+name: makefun_submission_preflight
+description: "Pass make.fun kit checks on the first attempt by running a preflight checklist before bundling and submitting."
+---
+
 # Make.fun Submission Preflight
 
 ## Author every entry file in session

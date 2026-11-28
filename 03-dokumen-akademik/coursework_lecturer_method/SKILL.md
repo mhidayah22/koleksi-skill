@@ -1,3 +1,8 @@
+---
+name: coursework_lecturer_method
+description: "Menjawab tugas kuliah dengan mengikuti metode dosen persis — rata-rata tertimbang, rasio dibulatkan 3 desimal, langkah 'Caranya', dan jurnal 31 Desember."
+---
+
 # Jawaban Tugas Kuliah Mengikuti Metode Dosen
 
 ## Baca materi dosen sebelum menghitung

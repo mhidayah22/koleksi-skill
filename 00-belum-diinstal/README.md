@@ -12,6 +12,7 @@ Folder ini berisi skill-skill yang **sudah dicek dan dinilai bagus, tapi belum d
 | `motion-design-skill` | 1 skill Motion Design | [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) (MIT) | Belum diinstal, disimpan 28 Nov 2026 |
 | `genjutsu` | 3 skill (cast, paint, bunshin) + 15 modul `_jutsu` | [AThevon/genjutsu](https://github.com/AThevon/genjutsu) (MIT, ~890 stars) | Belum diinstal, disimpan 28 Nov 2026 |
 | `modern-web-guidance` | 2 paket skill (modern-web-guidance + chrome-extensions), 211 panduan | [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) (Apache-2.0, ~19.968 stars) | Belum diinstal, disimpan 28 Nov 2026 |
+| `agent-skills` | 26 skill engineering (6 fase) + 10 command + 5 persona | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) (MIT, 120 ribu+ stars) | Belum diinstal, disimpan 28 Nov 2026 |
 
 ## Cara install nanti
 

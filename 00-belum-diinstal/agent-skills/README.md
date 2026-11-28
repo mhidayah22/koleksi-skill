@@ -1,0 +1,21 @@
+# Agent Skills (Addy Osmani)
+
+Paket skill engineering dari Addy Osmani (Engineering Director di Google Chrome, penulis *Learning JavaScript Design Patterns*) yang membuat agent coding bekerja seperti senior engineer — arsip, belum diinstal.
+
+- **Sumber:** [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) (MIT, 120 ribu+ stars)
+- **Isi:** 26 skill dalam 6 fase — DEFINE → PLAN → BUILD → VERIFY → REVIEW → SHIP — plus 10 slash command (`commands/`, format `.toml`: `/spec`, `/plan`, `/build`, `/test`, `/review`, `/ship`, `/constraints`, `/code-simplify`, `/a11y`, `/webperf`), 5 persona agent (`agents/`: code-reviewer, test-engineer, security-auditor, accessibility-auditor, web-performance-auditor), 7 checklist bersama (`references/`), dan 17 panduan instalasi per-agent (`docs/`). Ada juga `README-asli.md` (README asli Bahasa Inggris) dan `LICENSE`.
+- **Fungsi per fase:**
+  - **DEFINE:** `idea-refine`, `interview-me`, `spec-driven-development` — mempertajam ide, menggali kebutuhan lewat tanya-jawab, lalu menulis PRD/spec sebelum ada kode.
+  - **PLAN:** `planning-and-task-breakdown`, `constraint-driven-development`, `context-engineering` — memecah spec jadi tugas kecil yang bisa diverifikasi dan menetapkan standar kualitas.
+  - **BUILD:** `incremental-implementation`, `test-driven-development`, `frontend-ui-engineering`, `api-and-interface-design`, `source-driven-development` — membangun per slice tipis dengan tes dan verifikasi.
+  - **VERIFY:** `debugging-and-error-recovery`, `browser-testing-with-devtools`, `performance-optimization`, `accessibility-engineering` — membuktikan kode bekerja.
+  - **REVIEW:** `code-review-and-quality`, `doubt-driven-development`, `security-and-hardening`, `code-simplification` — review 5 sumbu dan review adversarial tiap keputusan penting.
+  - **SHIP:** `shipping-and-launch`, `ci-cd-and-automation`, `observability-and-instrumentation`, `git-workflow-and-versioning`, `deprecation-and-migration`, `documentation-and-adrs` — checklist pre-launch, rollout bertahap, rollback, monitoring.
+  - **Meta:** `using-agent-skills` — memetakan tugas ke skill yang tepat dan menetapkan aturan operasi bersama.
+- **Script yang ikut disimpan (sudah dibaca dan dicek Finch 28 Nov 2026):** hanya 3 script di dalam folder skill — `idea-refine/scripts/idea-refine.sh` (cuma membuat folder `docs/ideas`), `constraint-driven-development/scripts/quality-gate.mjs` (membaca laporan semgrep/axe JSON dan menghitung temuan yang memblokir; tanpa jaringan, tanpa menulis file), dan `accessibility-engineering/scripts/audit-a11y.sh` (menjalankan audit aksesibilitas pakai axe-core + pa11y lewat `npx` dengan versi yang di-pin — script ini mengunduh paket npm saat dijalankan). Ketiganya bukan virus; script pertama dan kedua murni lokal.
+- **Yang tidak ikut disimpan:** script perawatan repo (`scripts/` — validator, eval runner), `evals/`, `hooks/` (hook sesi khusus Claude Code), dan file manifest/plugin per-agent (`.agents/`, `.claude/`, `.claude-plugin/`, `.codex-plugin/`, `.gemini/`, `.opencode/`, `plugin.json`) — itu file instalasi khusus tiap agent dan alat QA author-nya, bukan isi skill.
+- **Catatan tumpang tindih dengan skill yang sudah terinstall di VM Finch:** `test-driven-development` duplikat persis dengan skill Superpowers; `using-agent-skills` ≈ `using-superpowers`; `spec-driven-development`, `planning-and-task-breakdown`, `incremental-implementation`, `code-review-and-quality`, `debugging-and-error-recovery`, `idea-refine`/`interview-me`, dan `frontend-ui-engineering` punya padanan sebagian di Superpowers dan Matt Pocock. Yang benar-benar baru sekitar 15–17 skill, terutama `security-and-hardening`, `shipping-and-launch`, `ci-cd-and-automation`, `observability-and-instrumentation`, `api-and-interface-design`, `accessibility-engineering`, dan `doubt-driven-development`.
+
+## Cara install nanti
+
+Beri tahu Finch "install agent-skills" (atau sebut skill tertentu, misalnya "install security-and-hardening aja"). Finch akan menyalin folder skill yang dipilih ke `~/workspace/custom-skills/` dan `~/.agents/skills/`, lalu memindahkannya dari `00-belum-diinstal/` ke kategori yang sesuai. Perhatian: install per-skill hanya menyalin `skills/<nama>/` saja — checklist bersama di `references/` perlu ikut disalin supaya skill-nya lengkap.

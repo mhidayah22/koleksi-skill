@@ -6,7 +6,7 @@ Arsip skill yang terinstall di VM Finch (komputer Finch), **bukan di PC Hidayah*
 
 ## Daftar Isi
 
-- [00 — Belum Diinstal (Arsip)](#00--belum-diinstal-arsip) (13 skill Three.js + 8 skill GSAP + Design DNA + Motion Design + Genjutsu + Modern Web Guidance, belum diinstal)
+- [00 — Belum Diinstal (Arsip)](#00--belum-diinstal-arsip) (13 skill Three.js + 8 skill GSAP + Design DNA + Motion Design + Genjutsu + Modern Web Guidance + Agent Skills Addy Osmani, belum diinstal)
 - [01 — Video, Animasi & Media](#01--video-animasi--media) (13 skill)
 - [02 — Coding & Engineering](#02--coding--engineering) (19 skill)
 - [03 — Dokumen & Akademik](#03--dokumen--akademik) (8 skill)
@@ -32,6 +32,7 @@ Skill yang sudah dicek dan dinilai bagus, tapi **belum diinstal** di VM Finch. D
 | `motion-design-skill` (LottieFiles) | 1 skill Motion Design | Prinsip motion design universal: WHY/WHAT/HOW, checklist 8 langkah, 4 archetype (Playful, Premium, Corporate, Energetic), tabel durasi & easing. Disimpan 28 Nov 2026. |
 | `genjutsu` (AThevon) | 3 skill (cast, paint, bunshin) + 15 modul `_jutsu` | Animasikan satu interface, desain keseluruhan tampilan produk, atau bangun satu website penuh. Catatan: dites hanya di Claude Code, install resmi lewat genjutsu.athevon.dev, biaya token ~4x run biasa. Disimpan 28 Nov 2026. |
 | `modern-web-guidance` (Google Chrome) | 2 paket skill, 211 panduan web modern | Bikin agent menulis HTML/CSS/JS pakai cara modern bawaan browser (Popover API, anchor positioning, View Transitions, container queries) + data kompatibilitas browser, bukan pola jadul. Disimpan 28 Nov 2026. |
+| `agent-skills` (Addy Osmani) | 26 skill engineering (6 fase) + 10 command + 5 persona | Bikin agent coding bekerja kayak senior engineer: dari ide → spec → plan → build → verify → review → ship, dengan quality gate di tiap fase. Disimpan 28 Nov 2026. |
 
 ### 01 — Video, Animasi & Media
 
@@ -152,7 +153,7 @@ Skill yang sudah dicek dan dinilai bagus, tapi **belum diinstal** di VM Finch. D
 koleksi-skill/
 ├── README.md
 ├── .gitignore
-├── 00-belum-diinstal/           (arsip: Three.js, GSAP, Design DNA, Motion Design, Genjutsu, Modern Web Guidance)
+├── 00-belum-diinstal/           (arsip: Three.js, GSAP, Design DNA, Motion Design, Genjutsu, Modern Web Guidance, Agent Skills Addy Osmani)
 ├── 01-video-animasi-media/      (13 skill)
 ├── 02-coding-engineering/       (19 skill)
 ├── 03-dokumen-akademik/         (8 skill)

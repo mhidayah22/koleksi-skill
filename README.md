@@ -4,7 +4,39 @@ Arsip skill yang terinstall di VM Finch (komputer Finch), **bukan di PC Hidayah*
 
 **Total: 64 skill**, dikelompokkan ke dalam 9 kategori berdasarkan fungsinya. Tiap skill disimpan utuh di dalam folder kategorinya, lengkap dengan `SKILL.md` dan file pendukungnya.
 
+## Preferensi Bila Ada Duplikat
+
+Repo ini berisi 136 file `SKILL.md`: 64 skill terinstal + 72 skill arsip di `00-belum-diinstal`. Beberapa skill fungsinya tumpang-tindih. Bila dua skill bisa dipakai untuk pekerjaan yang sama, dahulukan yang di kolom "Dipakai duluan" — yang di kolom "Cadangan" tetap disimpan sebagai arsip, jangan dihapus.
+
+### Nama sama persis
+
+| Skill | Dipakai duluan | Cadangan (arsip) |
+| --- | --- | --- |
+| `test-driven-development` | `02-coding-engineering/test-driven-development/` (Superpowers) | `00-belum-diinstal/agent-skills/skills/test-driven-development/` (Addy Osmani) |
+| `ui-ux-pro-max` | `05-desain-ui-ux/ui-ux-pro-max/` | `00-belum-diinstal/genjutsu/_jutsu/ui-ux-pro-max/` (salinan di dalam Genjutsu) |
+
+### Fungsi sama, beda skill
+
+| Pekerjaan | Dipakai duluan (terinstal) | Cadangan (arsip) |
+| --- | --- | --- |
+| Debugging | `systematic-debugging` (+ `diagnosing-superpowers`) | `debugging-and-error-recovery` (Addy Osmani) |
+| Code review | `requesting-code-review` / `receiving-code-review` | `code-review-and-quality` (Addy Osmani) |
+| Perencanaan & spec | `writing-plans` + `executing-plans` (+ `wayfinder`) | `planning-and-task-breakdown`, `spec-driven-development` (Addy Osmani) |
+| Desain frontend/UI | `frontend-design` + `ui-ux-pro-max` | `frontend-ui-engineering` (Addy Osmani) |
+| Aturan dasar agent | `using-superpowers` | `using-agent-skills` (Addy Osmani) |
+| Gali ide / wawancara | `brainstorming` + `grill-with-docs` | `idea-refine`, `interview-me` (Addy Osmani) |
+| Jalankan rencana | `executing-plans` + `subagent-driven-development` | `incremental-implementation` (Addy Osmani) |
+| Selesaikan & rilis | `finishing-a-development-branch` | `shipping-and-launch` (Addy Osmani) |
+| Riset web/sosmed | `agent-reach` (gratis, tanpa API key) | `research`, `tavily-research`, `firecrawl-deep-research`, `parallel-deep-research` (pilih sesuai mesin/API key yang tersedia) |
+| Spreadsheet/Excel | `xlsx` untuk olah file; `spreadsheet` untuk format keuangan/IB | — |
+| Bikin klip video | `video-clip-maker` (YouTube → klip); `ai-clipping-skill` (kampanye clipping berbayar) | — |
+| Caption video | `remotion-captions` (Remotion); `captions-overlay` (HyperFrames) | — |
+
+Catatan: GSAP (9 skill), Three.js (13 skill), dan Remotion (6 skill) bukan duplikat — itu sub-skill dalam satu paket, masing-masing mengurus satu bagian.
+
 ## Daftar Isi
+
+- [Preferensi Bila Ada Duplikat](#preferensi-bila-ada-duplikat) (baca dulu bila dua skill tumpang-tindih)
 
 - [00 — Belum Diinstal (Arsip)](#00--belum-diinstal-arsip) (13 skill Three.js + 8 skill GSAP + Design DNA + Motion Design + Genjutsu + Modern Web Guidance + Agent Skills Addy Osmani + Impeccable, belum diinstal)
 - [01 — Video, Animasi & Media](#01--video-animasi--media) (13 skill)

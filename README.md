@@ -1,0 +1,153 @@
+# Koleksi Skill Finch
+
+Arsip skill yang terinstall di VM Finch (komputer Finch), **bukan di PC Hidayah**. Repo ini dibuat 28 November 2026 sebagai cadangan dan katalog skill-skill yang dipakai Finch sehari-hari — supaya bisa dilihat, dicari, dan dipasang ulang kapan saja.
+
+**Total: 63 skill**, dikelompokkan ke dalam 10 kategori berdasarkan fungsinya. Tiap skill disimpan utuh di dalam folder kategorinya, lengkap dengan `SKILL.md` dan file pendukungnya.
+
+## Daftar Isi
+
+- [01 — Video, Animasi & Media](#01--video-animasi--media) (13 skill)
+- [02 — Coding & Engineering](#02--coding--engineering) (19 skill)
+- [03 — Dokumen & Akademik](#03--dokumen--akademik) (8 skill)
+- [04 — Marketing & Konten](#04--marketing--konten) (7 skill)
+- [05 — Desain UI/UX](#05--desain-uiux) (2 skill)
+- [06 — Riset & Pencarian Web](#06--riset--pencarian-web) (5 skill)
+- [07 — Browser & Otomasi](#07--browser--otomasi) (1 skill)
+- [08 — Catur](#08--catur) (2 skill)
+- [09 — Make.fun](#09--makefun) (3 skill)
+- [10 — Produktivitas & Belajar](#10--produktivitas--belajar) (3 skill)
+
+## Semua Skill
+
+### 01 — Video, Animasi & Media
+
+| Skill | Deskripsi |
+| --- | --- |
+| `remotion-create` | Membuat proyek video Remotion baru dari nol. |
+| `remotion-render` | Mengekspor video Remotion jadi file video, gambar diam, atau timeline OpenTimelineIO yang bisa diedit. |
+| `remotion-captions` | Menyalin, menampilkan, dan menganimasikan teks caption di video Remotion. |
+| `remotion-best-practices` | Panduan utama (router) untuk semua skill Remotion — menjaga proyek tetap rapi dan sesuai praktik terbaik. |
+| `remotion-studio` | Menampilkan pratinjau video Remotion sebelum di-render. |
+| `remocn` | Memilih dan merangkai komponen Remotion siap pakai — animasi, transisi, latar, caption, dan template video — dari katalog remocn. |
+| `hyperframes` | Membuat, mengedit, menganimasikan, dan me-render video dengan HyperFrames (HTML yang diubah jadi video), termasuk film peluncuran, explainer, video musik, grafik, dan klip vertikal. |
+| `captions-overlay` | Aturan penempatan caption di video HyperFrames — caption sebagai lapisan (overlay) di atas film, bukan pita bawah yang dipesan. |
+| `lemo-opuscar` | Mengarahkan dan memproduksi film pendek yang seluruhnya dibuat dengan kode, dalam gaya-gaya pustaka Lemo-Opuscar (misalnya lukisan cat minyak, cat air, ukiyo-e). |
+| `video` | Membantu memilih pendekatan pembuatan video — rekaman layar, avatar AI, video hasil generate, atau template — dan membuatnya secara berulang. |
+| `video-clip-maker` | Mengubah video YouTube jadi klip-klip pendek: mengunduh dengan yt-dlp, menyalin transkrip dengan Whisper, mencari momen lucu/menarik, lalu memotongnya jadi klip 1080p dengan FFmpeg. |
+| `ai-clipping-skill` | Kliping video AI untuk kampanye berbayar Whop/Content Rewards — mengubah brief kampanye jadi checklist, memotong klip vertikal per akun dengan caption dan hook, lalu mempostingnya ke TikTok, Reels, dan YouTube Shorts. |
+| `scenario` | Menghubungkan agent ke Scenario (scenario.com) untuk membuat gambar, video, 3D, audio, sprite, tekstur, dan aset game. |
+
+### 02 — Coding & Engineering
+
+| Skill | Deskripsi |
+| --- | --- |
+| `brainstorming` | Wajib dipakai sebelum pekerjaan kreatif apa pun — menggali apa yang sebenarnya diinginkan pengguna sebelum membangun sesuatu. |
+| `diagnosing-superpowers` | Dipakai saat sesi Superpowers berjalan salah — pekerjaan berulang, rencana diabaikan, hasil buruk — lalu mencari tahu penyebabnya. |
+| `dispatching-parallel-agents` | Membagi dua tugas independen atau lebih ke beberapa agent yang bekerja paralel tanpa saling menunggu. |
+| `executing-plans` | Menjalankan rencana implementasi di sesi ini sebagai pelaksana langsung, saat tidak memakai subagent. |
+| `finishing-a-development-branch` | Dipakai saat implementasi selesai dan semua tes lolos — memutuskan cara menggabungkan pekerjaan ke branch utama. |
+| `receiving-code-review` | Menanggapi masukan code review dengan ketat dan terverifikasi sebelum menerapkan saran — bukan sekadar menuruti. |
+| `requesting-code-review` | Meminta review kode saat tugas selesai, fitur besar diimplementasikan, atau sebelum merge, untuk memastikan pekerjaan memenuhi syarat. |
+| `subagent-driven-development` | Menjalankan rencana implementasi dengan subagent untuk tugas-tugas yang independen. |
+| `systematic-debugging` | Alur debugging yang disiplin — mengamati, berhipotesis, menguji, lalu memperbaiki — dipakai sebelum mengusulkan perbaikan apa pun. |
+| `test-driven-development` | Menulis tes yang gagal dulu sebelum menulis kode implementasi (red-green-refactor). |
+| `using-git-worktrees` | Memulai pekerjaan fitur di workspace yang terisolasi, memakai git worktree agar tidak mengganggu workspace yang sedang berjalan. |
+| `using-superpowers` | Aturan dasar Superpowers — memeriksa skill yang relevan sebelum menjawab atau bertindak apa pun, termasuk sebelum bertanya. |
+| `verification-before-completion` | Memverifikasi pekerjaan dengan perintah dan bukti nyata sebelum mengklaim sesuatu selesai, lolos, atau sudah diperbaiki. |
+| `writing-plans` | Menulis rencana implementasi dari spesifikasi untuk tugas bertahap, sebelum menyentuh kode. |
+| `writing-skills` | Membuat skill baru, mengedit skill yang ada, atau memverifikasi skill berfungsi sebelum dipakai. |
+| `grill-with-docs` | Wawancara yang ketat untuk mempertajam rencana/desain, sekaligus membuat dokumen ADR dan glosarium proyek. |
+| `improve-codebase-architecture` | Memindai codebase untuk mencari peluang perbaikan arsitektur, menyajikannya sebagai laporan HTML, lalu membahas pilihan yang dipilih. |
+| `wayfinder` | Merencanakan pekerjaan besar yang tidak muat dalam satu sesi sebagai peta tiket keputusan, lalu menyelesaikannya satu per satu sampai tujuan jelas. |
+| `vercel-react-best-practices` | Panduan optimasi performa React dan Next.js dari tim engineering Vercel untuk menulis, meninjau, atau merombak kode. |
+
+### 03 — Dokumen & Akademik
+
+| Skill | Deskripsi |
+| --- | --- |
+| `pdf` | Mengolah file PDF — membaca/mengekstrak teks dan tabel, menggabungkan, memisah, dan memutar halaman. |
+| `docx` | Membuat, membaca, mengedit, dan memanipulasi dokumen Word (.docx) dan template (.dotx). |
+| `pptx` | Membuat, membaca, dan mengedit file presentasi PowerPoint (.pptx/.potx), termasuk slide deck dan pitch deck. |
+| `xlsx` | Membuka, membaca, mengedit, dan memperbaiki file spreadsheet (.xlsx, .xlsm, .csv, .tsv). |
+| `spreadsheet` | Membuat, mengedit, menganalisis, dan memformat spreadsheet dengan workflow yang memahami rumus dan perhitungan ulang. |
+| `indonesian-academic-writing` | Menulis, menyunting, dan menelaah karya akademik berbahasa Indonesia, dari paragraf dan argumentasi sampai naskah utuh. |
+| `naskah-id` | Menulis dan menyunting karya ilmiah berbahasa Indonesia yang natural dan baku (EYD V, KBBI) — artikel jurnal, skripsi, tesis, proposal, dan laporan penelitian. |
+| `coursework_lecturer_method` | Menjawab tugas kuliah dengan mengikuti metode dosen persis — rata-rata tertimbang, rasio dibulatkan 3 desimal, langkah "Caranya", dan jurnal 31 Desember. |
+
+### 04 — Marketing & Konten
+
+| Skill | Deskripsi |
+| --- | --- |
+| `copywriting` | Menulis atau menulis ulang teks halaman (homepage, landing, pricing) — mendiagnosis brief dulu, lalu memilih headline dan janji yang paling kuat. |
+| `cro` | Meningkatkan konversi halaman atau formulir — mencari tahu kenapa halaman tidak mengubah pengunjung jadi pembeli dan apa yang diubah duluan. |
+| `seo-audit` | Mengaudit dan mendiagnosis SEO — kenapa traffic turun, halaman tidak ranking, atau setup canonical/redirect bermasalah. |
+| `social` | Membuat konten sosial organik untuk LinkedIn, X, Instagram, TikTok, atau Facebook — postingan, thread, carousel, dan video pendek. |
+| `content-strategy` | Merencanakan konten — klaster topik, kalender editorial, dan roadmap yang terikat ke pelanggan dan tujuan bisnis. |
+| `analytics` | Menyusun atau mengaudit analitik — tracking plan, GA4, GTM, Mixpanel, PostHog, UTM — dan memastikan angka dihitung dengan benar. |
+| `marketing-psychology` | Menerapkan psikologi ke pemasaran — bias, model mental, anchoring, social proof — dan menilai apakah taktik persuasi itu jujur. |
+
+### 05 — Desain UI/UX
+
+| Skill | Deskripsi |
+| --- | --- |
+| `ui-ux-pro-max` | Kecerdasan desain UI/UX untuk web, mobile, dan desktop — mendesain, meninjau, atau memperbaiki antarmuka, termasuk design system dan aksesibilitas. |
+| `frontend-design` | Panduan desain visual yang khas dan disengaja saat membangun atau merombak UI — arah estetika, tipografi, dan pilihan yang tidak terasa seperti template. |
+
+### 06 — Riset & Pencarian Web
+
+| Skill | Deskripsi |
+| --- | --- |
+| `research` | Meneliti satu topik dari sumber primer yang tepercaya dan mencatat hasilnya sebagai file Markdown yang dikutip. |
+| `parallel-deep-research` | Riset mendalam hanya saat pengguna secara eksplisit minta "deep research" atau laporan yang menyeluruh — lebih lambat dan mahal dari pencarian biasa. |
+| `firecrawl-deep-research` | Menghasilkan laporan analitis yang intens dan dikutip lengkap — ringkasan eksekutif, temuan multi-sudut, pandangan kontra, dan sumber — untuk topik kompleks. |
+| `tavily-research` | Meneliti topik secara mendalam dengan Tavily, mengumpulkan dan menimbang banyak sumber untuk menganalisis pasar, kebijakan, teknologi, atau tren. |
+| `find-skills` | Membantu menemukan dan memasang skill agent lain saat pengguna bertanya "bagaimana cara X" atau ingin menambah kemampuan. |
+
+### 07 — Browser & Otomasi
+
+| Skill | Deskripsi |
+| --- | --- |
+| `agent-browser` | Automasi browser lewat CLI untuk agent AI — membuka halaman, mengisi formulir, mengklik tombol, mengambil screenshot, dan mengekstrak data dari website. |
+
+### 08 — Catur
+
+| Skill | Deskripsi |
+| --- | --- |
+| `chess-analysis` | Menganalisis partai atau posisi catur dari PGN, FEN, deskripsi, atau screenshot papan — menemukan kesalahan kunci, taktik yang terlewat, dan langkah yang benar. |
+| `chess-opening-coach` | Menyusun repertoar pembukaan yang kecil dan koheren sesuai gaya dan level — langkah yang layak dipelajari beserta rencana dan jebakannya. |
+
+### 09 — Make.fun
+
+| Skill | Deskripsi |
+| --- | --- |
+| `makefun-variant-testing` | Playbook bounty make.fun — membuat 5–8 varian per bounty, menilainya berpasangan, dan mengulang sampai masuk standar pemenang. |
+| `makefun-competitor` | Menganalisis entri leaderboard publik make.fun dan aturan penilaiannya, mencari peluang berbasis bukti, lalu membangun entri kompetisi yang orisinal. |
+| `makefun_submission_preflight` | Checklist preflight sebelum submit bounty make.fun — memastikan bundle, riwayat penggunaan, dan push GitHub sudah benar agar lolos kit check di percobaan pertama. |
+
+### 10 — Produktivitas & Belajar
+
+| Skill | Deskripsi |
+| --- | --- |
+| `teach` | Mengajarkan skill atau konsep baru kepada pengguna selama beberapa sesi, memakai direktori kerja sebagai ruang belajar yang tersimpan. |
+| `handoff` | Memadatkan percakapan saat ini menjadi dokumen handoff agar agent lain bisa melanjutkan pekerjaan. |
+| `wait-what` | Dipakai saat pesan terakhir tidak sampai ke pengguna — agent mengulang pesannya dengan konteks yang hilang, dalam bahasa yang mudah dipahami. |
+
+## Struktur Repo
+
+```
+koleksi-skill/
+├── README.md
+├── .gitignore
+├── 01-video-animasi-media/      (13 skill)
+├── 02-coding-engineering/       (19 skill)
+├── 03-dokumen-akademik/         (8 skill)
+├── 04-marketing-konten/         (7 skill)
+├── 05-desain-ui-ux/             (2 skill)
+├── 06-riset-pencarian-web/      (5 skill)
+├── 07-browser-otomasi/          (1 skill)
+├── 08-catur/                    (2 skill)
+├── 09-make-fun/                 (3 skill)
+└── 10-produktivitas-belajar/    (3 skill)
+```
+
+Tiap folder kategori berisi folder skill utuh (disalin dari `~/workspace/custom-skills/`) dan `README.md` kategori dengan deskripsi tiap skill dalam Bahasa Indonesia.

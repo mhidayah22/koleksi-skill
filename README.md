@@ -6,6 +6,7 @@ Arsip skill yang terinstall di VM Finch (komputer Finch), **bukan di PC Hidayah*
 
 ## Daftar Isi
 
+- [00 — Belum Diinstal (Arsip)](#00--belum-diinstal-arsip) (13 skill Three.js, belum diinstal)
 - [01 — Video, Animasi & Media](#01--video-animasi--media) (13 skill)
 - [02 — Coding & Engineering](#02--coding--engineering) (19 skill)
 - [03 — Dokumen & Akademik](#03--dokumen--akademik) (8 skill)
@@ -18,6 +19,14 @@ Arsip skill yang terinstall di VM Finch (komputer Finch), **bukan di PC Hidayah*
 - [10 — Produktivitas & Belajar](#10--produktivitas--belajar) (3 skill)
 
 ## Semua Skill
+
+### 00 — Belum Diinstal (Arsip)
+
+Skill yang sudah dicek dan dinilai bagus, tapi **belum diinstal** di VM Finch. Detailnya ada di [00-belum-diinstal/README.md](00-belum-diinstal/README.md).
+
+| Paket | Skill | Deskripsi |
+| --- | --- | --- |
+| `threejs-skills` (CloudAI-X) | 13 skill Three.js (r186) | Scene, geometri, material, lighting, tekstur, animasi, loader glTF, shader, postprocessing, interaksi, performa, React Three Fiber, dan asset pipeline. Disimpan 28 Nov 2026, install pas butuh. |
 
 ### 01 — Video, Animasi & Media
 

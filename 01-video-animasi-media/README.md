@@ -1,6 +1,6 @@
 # 01 — Video, Animasi & Media
 
-Kategori ini berisi skill untuk membuat video dan media: video kode dengan Remotion dan HyperFrames, klip pendek untuk TikTok/Reels/Shorts, sampai pembuatan aset gambar dan game. Total **13 skill**.
+Kategori ini berisi skill untuk membuat video dan media: video kode dengan Remotion dan HyperFrames, klip pendek untuk TikTok/Reels/Shorts, sampai pembuatan aset gambar dan game. Total **19 skill** (13 terinstal + 6 arsip baru, disimpan 29 Nov 2026).
 
 | Skill | Deskripsi |
 | --- | --- |
@@ -17,3 +17,9 @@ Kategori ini berisi skill untuk membuat video dan media: video kode dengan Remot
 | `video-clip-maker` | Mengubah video YouTube jadi klip-klip pendek: mengunduh dengan yt-dlp, menyalin transkrip dengan Whisper, mencari momen lucu/menarik, lalu memotongnya jadi klip 1080p dengan FFmpeg. |
 | `ai-clipping-skill` | Kliping video AI untuk kampanye berbayar Whop/Content Rewards — mengubah brief kampanye jadi checklist, memotong klip vertikal per akun dengan caption dan hook, lalu mempostingnya ke TikTok, Reels, dan YouTube Shorts. |
 | `scenario` | Menghubungkan agent ke Scenario (scenario.com) untuk membuat gambar, video, 3D, audio, sprite, tekstur, dan aset game. |
+| `faster-whisper` | **Belum diinstal.** Transkrip audio/video jadi teks atau subtitle (SRT/VTT) — Whisper lewat CTranslate2, sampai 4x lebih cepat, jalan di CPU. |
+| `auto-editor` | **Belum diinstal.** Edit video/audio otomatis dari CLI — potong bagian hening, atur pace, efek, transisi, transkrip, export (5 skill). |
+| `moviepy` | **Belum diinstal.** Edit video dengan Python — potong, gabung, judul, compositing, efek custom, GIF (v2.0). |
+| `piper` | **Belum diinstal.** Text-to-speech neural lokal (CPU, tanpa API key) — suara diunduh terpisah, termasuk suara Jepang. |
+| `openverse` | **Belum diinstal.** Cari gambar dan audio berlisensi terbuka (Creative Commons) lewat website/API tanpa API key. |
+| `blender` | **Belum diinstal.** Aplikasi 3D (modeling, rigging, animasi, rendering) — render berat lewat Colab, bukan di VM. |

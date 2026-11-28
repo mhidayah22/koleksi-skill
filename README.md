@@ -2,11 +2,11 @@
 
 Arsip skill yang terinstall di VM Finch (komputer Finch), **bukan di PC Hidayah**. Repo ini dibuat 28 November 2026 sebagai cadangan dan katalog skill-skill yang dipakai Finch sehari-hari — supaya bisa dilihat, dicari, dan dipasang ulang kapan saja.
 
-**Total: 64 skill**, dikelompokkan ke dalam 9 kategori berdasarkan fungsinya. Tiap skill disimpan utuh di dalam folder kategorinya, lengkap dengan `SKILL.md` dan file pendukungnya.
+**Total: 64 skill terinstal**, dikelompokkan ke dalam 9 kategori berdasarkan fungsinya. Selain itu ada **90 skill arsip yang belum diinstal**: 72 di `00-belum-diinstal` dan 18 yang langsung disimpan di folder fungsinya (29 Nov 2026). Tiap skill disimpan utuh di dalam folder kategorinya, lengkap dengan `SKILL.md` dan file pendukungnya.
 
 ## Preferensi Bila Ada Duplikat
 
-Repo ini berisi 136 file `SKILL.md`: 64 skill terinstal + 72 skill arsip di `00-belum-diinstal`. Beberapa skill fungsinya tumpang-tindih. Bila dua skill bisa dipakai untuk pekerjaan yang sama, dahulukan yang di kolom "Dipakai duluan" — yang di kolom "Cadangan" tetap disimpan sebagai arsip, jangan dihapus.
+Repo ini berisi 154 file `SKILL.md`: 64 skill terinstal + 72 skill arsip di `00-belum-diinstal` + 18 skill arsip di folder fungsi (`faster-whisper`, `auto-editor` 5, `moviepy`, `piper`, `openverse`, `blender` di 01; `chrome-devtools-mcp` 8 di 07). Beberapa skill fungsinya tumpang-tindih. Bila dua skill bisa dipakai untuk pekerjaan yang sama, dahulukan yang di kolom "Dipakai duluan" — yang di kolom "Cadangan" tetap disimpan sebagai arsip, jangan dihapus.
 
 ### Nama sama persis
 
@@ -39,13 +39,13 @@ Catatan: GSAP (9 skill), Three.js (13 skill), dan Remotion (6 skill) bukan dupli
 - [Preferensi Bila Ada Duplikat](#preferensi-bila-ada-duplikat) (baca dulu bila dua skill tumpang-tindih)
 
 - [00 — Belum Diinstal (Arsip)](#00--belum-diinstal-arsip) (13 skill Three.js + 8 skill GSAP + Design DNA + Motion Design + Genjutsu + Modern Web Guidance + Agent Skills Addy Osmani + Impeccable, belum diinstal)
-- [01 — Video, Animasi & Media](#01--video-animasi--media) (13 skill)
+- [01 — Video, Animasi & Media](#01--video-animasi--media) (19 skill: 13 terinstal + 6 arsip)
 - [02 — Coding & Engineering](#02--coding--engineering) (19 skill)
 - [03 — Dokumen & Akademik](#03--dokumen--akademik) (8 skill)
 - [04 — Marketing & Konten](#04--marketing--konten) (8 skill)
 - [05 — Desain UI/UX](#05--desain-uiux) (2 skill)
 - [06 — Riset & Pencarian Web](#06--riset--pencarian-web) (7 skill)
-- [07 — Browser & Otomasi](#07--browser--otomasi) (1 skill)
+- [07 — Browser & Otomasi](#07--browser--otomasi) (9 skill: 1 terinstal + 8 arsip)
 - [09 — Make.fun](#09--makefun) (3 skill)
 - [10 — Produktivitas & Belajar](#10--produktivitas--belajar) (3 skill)
 
@@ -82,6 +82,12 @@ Skill yang sudah dicek dan dinilai bagus, tapi **belum diinstal** di VM Finch. D
 | `video-clip-maker` | Mengubah video YouTube jadi klip-klip pendek: mengunduh dengan yt-dlp, menyalin transkrip dengan Whisper, mencari momen lucu/menarik, lalu memotongnya jadi klip 1080p dengan FFmpeg. |
 | `ai-clipping-skill` | Kliping video AI untuk kampanye berbayar Whop/Content Rewards — mengubah brief kampanye jadi checklist, memotong klip vertikal per akun dengan caption dan hook, lalu mempostingnya ke TikTok, Reels, dan YouTube Shorts. |
 | `scenario` | Menghubungkan agent ke Scenario (scenario.com) untuk membuat gambar, video, 3D, audio, sprite, tekstur, dan aset game. |
+| `faster-whisper` | **Belum diinstal.** Transkrip audio/video jadi teks atau subtitle (SRT/VTT) — Whisper lewat CTranslate2, sampai 4x lebih cepat, jalan di CPU. |
+| `auto-editor` | **Belum diinstal.** Edit video/audio otomatis dari CLI — potong bagian hening, atur pace, efek, transisi, transkrip, export (5 skill). |
+| `moviepy` | **Belum diinstal.** Edit video dengan Python — potong, gabung, judul, compositing, efek custom, GIF (v2.0). |
+| `piper` | **Belum diinstal.** Text-to-speech neural lokal (CPU, tanpa API key) — suara diunduh terpisah, termasuk suara Jepang. |
+| `openverse` | **Belum diinstal.** Cari gambar dan audio berlisensi terbuka (Creative Commons) lewat website/API tanpa API key. |
+| `blender` | **Belum diinstal.** Aplikasi 3D (modeling, rigging, animasi, rendering) — render berat lewat Colab, bukan di VM. |
 
 ### 02 — Coding & Engineering
 
@@ -157,6 +163,7 @@ Skill yang sudah dicek dan dinilai bagus, tapi **belum diinstal** di VM Finch. D
 | Skill | Deskripsi |
 | --- | --- |
 | `agent-browser` | Automasi browser lewat CLI untuk agent AI — membuka halaman, mengisi formulir, mengklik tombol, mengambil screenshot, dan mengekstrak data dari website. |
+| `chrome-devtools-mcp` | **Belum diinstal.** Server MCP resmi Google — agent mengendalikan dan memeriksa Chrome yang sedang berjalan (debugging, screenshot, performa, otomatisasi). Butuh Chrome terinstal; tidak jalan di VM. |
 
 ### 09 — Make.fun
 
@@ -181,13 +188,13 @@ koleksi-skill/
 ├── README.md
 ├── .gitignore
 ├── 00-belum-diinstal/           (arsip: Three.js, GSAP, Design DNA, Motion Design, Genjutsu, Modern Web Guidance, Agent Skills Addy Osmani, Impeccable)
-├── 01-video-animasi-media/      (13 skill)
+├── 01-video-animasi-media/      (19 skill: 13 terinstal + 6 arsip)
 ├── 02-coding-engineering/       (19 skill)
 ├── 03-dokumen-akademik/         (8 skill)
 ├── 04-marketing-konten/         (8 skill)
 ├── 05-desain-ui-ux/             (2 skill)
 ├── 06-riset-pencarian-web/      (7 skill)
-├── 07-browser-otomasi/          (1 skill)
+├── 07-browser-otomasi/          (9 skill: 1 terinstal + 8 arsip)
 ├── 09-make-fun/                 (3 skill)
 └── 10-produktivitas-belajar/    (3 skill)
 ```

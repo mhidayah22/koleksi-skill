@@ -53,17 +53,35 @@ Catatan: GSAP (9 skill), Three.js (13 skill), dan Remotion (6 skill) bukan dupli
 
 ### 00 — Belum Diinstal (Arsip)
 
-Skill yang sudah dicek dan dinilai bagus, tapi **belum diinstal** di VM Finch. Detailnya ada di [00-belum-diinstal/README.md](00-belum-diinstal/README.md).
+Skill yang sudah dicek dan dinilai bagus, tapi **belum diinstal** di VM Finch. Daftar lengkap per skill ada di [00-belum-diinstal/README.md](00-belum-diinstal/README.md) — dikelompokkan berdasarkan fungsi.
+
+#### 3D Web
 
 | Paket | Skill | Deskripsi |
 | --- | --- | --- |
 | `threejs-skills` (CloudAI-X) | 13 skill Three.js (r186) | Scene, geometri, material, lighting, tekstur, animasi, loader glTF, shader, postprocessing, interaksi, performa, React Three Fiber, dan asset pipeline. Disimpan 28 Nov 2026, install pas butuh. |
-| `gsap-skills` (GreenSock) | 8 skill GSAP | Core, timeline, ScrollTrigger, plugins, utils, React, performa 60fps, dan frameworks. Disimpan 28 Nov 2026, install pas butuh. |
-| `design-dna` (zanwei) | 1 skill Design DNA + script pengukuran warna | Mengubah screenshot/URL website referensi jadi profil "Design DNA" JSON, lalu generate UI baru dari profil itu. Script `measure-colors.mjs`/`verify.mjs` ikut disimpan (sudah dicek, matematika warna murni). Disimpan 28 Nov 2026. |
-| `motion-design-skill` (LottieFiles) | 1 skill Motion Design | Prinsip motion design universal: WHY/WHAT/HOW, checklist 8 langkah, 4 archetype (Playful, Premium, Corporate, Energetic), tabel durasi & easing. Disimpan 28 Nov 2026. |
-| `genjutsu` (AThevon) | 3 skill (cast, paint, bunshin) + 15 modul `_jutsu` | Animasikan satu interface, desain keseluruhan tampilan produk, atau bangun satu website penuh. Catatan: dites hanya di Claude Code, install resmi lewat genjutsu.athevon.dev, biaya token ~4x run biasa. Disimpan 28 Nov 2026. |
-| `modern-web-guidance` (Google Chrome) | 2 paket skill, 211 panduan web modern | Bikin agent menulis HTML/CSS/JS pakai cara modern bawaan browser (Popover API, anchor positioning, View Transitions, container queries) + data kompatibilitas browser, bukan pola jadul. Disimpan 28 Nov 2026. |
+
+#### Coding & Engineering
+
+| Paket | Skill | Deskripsi |
+| --- | --- | --- |
 | `agent-skills` (Addy Osmani) | 26 skill engineering (6 fase) + 10 command + 5 persona | Bikin agent coding bekerja kayak senior engineer: dari ide → spec → plan → build → verify → review → ship, dengan quality gate di tiap fase. Disimpan 28 Nov 2026. |
+| `modern-web-guidance` (Google Chrome) | 2 paket skill, 211 panduan web modern | Bikin agent menulis HTML/CSS/JS pakai cara modern bawaan browser (Popover API, anchor positioning, View Transitions, container queries) + data kompatibilitas browser, bukan pola jadul. Disimpan 28 Nov 2026. |
+| `genjutsu` (AThevon) | 3 skill (cast, paint, bunshin) + 17 modul `_jutsu` | Animasikan satu interface, desain keseluruhan tampilan produk, atau bangun satu website penuh. Catatan: dites hanya di Claude Code, install resmi lewat genjutsu.athevon.dev, biaya token ~4x run biasa. Disimpan 28 Nov 2026. |
+| `gsap-skills` (GreenSock) | 8 skill GSAP | Core, timeline, ScrollTrigger, plugins, utils, React, performa 60fps, dan frameworks. Disimpan 28 Nov 2026, install pas butuh. |
+
+#### Desain UI/UX
+
+| Paket | Skill | Deskripsi |
+| --- | --- | --- |
+| `design-dna` (zanwei) | 1 skill Design DNA + script pengukuran warna | Mengubah screenshot/URL website referensi jadi profil "Design DNA" JSON, lalu generate UI baru dari profil itu. Script `measure-colors.mjs`/`verify.mjs` ikut disimpan (sudah dicek, matematika warna murni). Disimpan 28 Nov 2026. |
+| `impeccable` (pbakaus) | 1 skill desain (24 command + detector 62 aturan anti-pattern AI slop) | Mengkritik dan menyempurnakan desain — "design vocabulary" untuk coding agent. Disimpan 28 Nov 2026. |
+
+#### Video, Animasi & Media
+
+| Paket | Skill | Deskripsi |
+| --- | --- | --- |
+| `motion-design-skill` (LottieFiles) | 1 skill Motion Design | Prinsip motion design universal: WHY/WHAT/HOW, checklist 8 langkah, 4 archetype (Playful, Premium, Corporate, Energetic), tabel durasi & easing. Disimpan 28 Nov 2026. |
 
 ### 01 — Video, Animasi & Media
 

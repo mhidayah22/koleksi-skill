@@ -12,6 +12,8 @@ Daftar di bawah dikelompokkan **berdasarkan fungsi**, bukan nama paket — supay
 
 Skill: `threejs-fundamentals`, `threejs-geometry`, `threejs-materials`, `threejs-lighting`, `threejs-textures`, `threejs-animation`, `threejs-loaders`, `threejs-shaders`, `threejs-postprocessing`, `threejs-interaction`, `threejs-performance`, `threejs-react-three-fiber`, `threejs-asset-pipeline`.
 
+✅ **Terinstal 29 Nov 2026** — sudah dipasang di VM Finch (`~/workspace/custom-skills/` + `~/.agents/skills/`). Folder tetap di sini sebagai arsip.
+
 ## Coding & Engineering
 
 ### [agent-skills](agent-skills/) — 26 skill engineering (6 fase) + 10 command + 5 persona
@@ -48,6 +50,8 @@ Skill: `gsap-core`, `gsap-timeline`, `gsap-scrolltrigger`, `gsap-plugins`, `gsap
 
 [pbakaus/impeccable](https://github.com/pbakaus/impeccable) (Apache-2.0, ~91 ribu stars). Mengkritik dan menyempurnakan desain — "design vocabulary" untuk coding agent: arahkan dengan polish dan keberanian, tinjau dengan kritik dan audit.
 
+✅ **Terinstal 29 Nov 2026** — sudah dipasang di VM Finch (`~/workspace/custom-skills/` + `~/.agents/skills/`). Cara install resmi untuk Muse adalah salin folder skill (tanpa design hook — Muse tidak punya lifecycle hook); telemetri dimatikan lewat `DO_NOT_TRACK=1`. Engine detector diunduh (terverifikasi checksum) saat pertama kali dipakai. Folder tetap di sini sebagai arsip.
+
 ## Video, Animasi & Media
 
 ### [motion-design-skill](motion-design-skill/) — 1 skill Motion Design
@@ -60,4 +64,4 @@ Bila dua skill fungsinya tumpang-tindih, dahulukan yang terinstal — lihat tabe
 
 ## Cara install nanti
 
-Beri tahu Finch skill mana yang mau diinstal (misalnya "install threejs-skills"), Finch akan menyalin foldernya ke `~/workspace/custom-skills/` dan `~/.agents/skills/`, lalu memindahkannya dari folder ini ke kategori yang sesuai (misalnya `01-video-animasi-media` atau kategori baru untuk 3D web).
+Beri tahu Finch skill mana yang mau diinstal (misalnya "install gsap-skills"), Finch akan menyalin foldernya ke `~/workspace/custom-skills/` dan `~/.agents/skills/`, lalu menandainya ✅ Terinstal di README ini dan README utama. Folder skill tetap di sini sebagai arsip (tidak dipindah, supaya tidak perlu hapus-upload ulang).

@@ -2,11 +2,11 @@
 
 Arsip skill yang terinstall di VM Finch (komputer Finch), **bukan di PC Hidayah**. Repo ini dibuat 28 November 2026 sebagai cadangan dan katalog skill-skill yang dipakai Finch sehari-hari — supaya bisa dilihat, dicari, dan dipasang ulang kapan saja.
 
-**Total: 64 skill terinstal**, dikelompokkan ke dalam 9 kategori berdasarkan fungsinya. Selain itu ada **90 skill arsip yang belum diinstal**: 72 di `00-belum-diinstal` dan 18 yang langsung disimpan di folder fungsinya (29 Nov 2026). Tiap skill disimpan utuh di dalam folder kategorinya, lengkap dengan `SKILL.md` dan file pendukungnya.
+**Total: 78 skill terinstal**, dikelompokkan ke dalam 9 kategori berdasarkan fungsinya. Selain itu ada **76 skill arsip yang belum diinstal**: 58 di `00-belum-diinstal` dan 18 yang langsung disimpan di folder fungsinya (29 Nov 2026). Tiap skill disimpan utuh di dalam folder kategorinya, lengkap dengan `SKILL.md` dan file pendukungnya.
 
 ## Preferensi Bila Ada Duplikat
 
-Repo ini berisi 154 file `SKILL.md`: 64 skill terinstal + 72 skill arsip di `00-belum-diinstal` + 18 skill arsip di folder fungsi (`faster-whisper`, `auto-editor` 5, `moviepy`, `piper`, `openverse`, `blender` di 01; `chrome-devtools-mcp` 8 di 07). Beberapa skill fungsinya tumpang-tindih. Bila dua skill bisa dipakai untuk pekerjaan yang sama, dahulukan yang di kolom "Dipakai duluan" — yang di kolom "Cadangan" tetap disimpan sebagai arsip, jangan dihapus.
+Repo ini berisi 154 file `SKILL.md`: 78 skill terinstal (64 di folder kategori + 14 di `00-belum-diinstal`: 13 Three.js + Impeccable) + 58 skill arsip di `00-belum-diinstal` + 18 skill arsip di folder fungsi (`faster-whisper`, `auto-editor` 5, `moviepy`, `piper`, `openverse`, `blender` di 01; `chrome-devtools-mcp` 8 di 07). Beberapa skill fungsinya tumpang-tindih. Bila dua skill bisa dipakai untuk pekerjaan yang sama, dahulukan yang di kolom "Dipakai duluan" — yang di kolom "Cadangan" tetap disimpan sebagai arsip, jangan dihapus.
 
 ### Nama sama persis
 
@@ -38,7 +38,7 @@ Catatan: GSAP (9 skill), Three.js (13 skill), dan Remotion (6 skill) bukan dupli
 
 - [Preferensi Bila Ada Duplikat](#preferensi-bila-ada-duplikat) (baca dulu bila dua skill tumpang-tindih)
 
-- [00 — Belum Diinstal (Arsip)](#00--belum-diinstal-arsip) (13 skill Three.js + 8 skill GSAP + Design DNA + Motion Design + Genjutsu + Modern Web Guidance + Agent Skills Addy Osmani + Impeccable, belum diinstal)
+- [00 — Belum Diinstal (Arsip)](#00--belum-diinstal-arsip) (GSAP + Design DNA + Motion Design + Genjutsu + Modern Web Guidance + Agent Skills Addy Osmani, belum diinstal; Three.js & Impeccable sudah terinstal 29 Nov 2026)
 - [01 — Video, Animasi & Media](#01--video-animasi--media) (19 skill: 13 terinstal + 6 arsip)
 - [02 — Coding & Engineering](#02--coding--engineering) (19 skill)
 - [03 — Dokumen & Akademik](#03--dokumen--akademik) (8 skill)
@@ -59,7 +59,7 @@ Skill yang sudah dicek dan dinilai bagus, tapi **belum diinstal** di VM Finch. D
 
 | Paket | Skill | Deskripsi |
 | --- | --- | --- |
-| `threejs-skills` (CloudAI-X) | 13 skill Three.js (r186) | Scene, geometri, material, lighting, tekstur, animasi, loader glTF, shader, postprocessing, interaksi, performa, React Three Fiber, dan asset pipeline. Disimpan 28 Nov 2026, install pas butuh. |
+| `threejs-skills` (CloudAI-X) | 13 skill Three.js (r186) | Scene, geometri, material, lighting, tekstur, animasi, loader glTF, shader, postprocessing, interaksi, performa, React Three Fiber, dan asset pipeline. Disimpan 28 Nov 2026. ✅ **Terinstal 29 Nov 2026.** |
 
 #### Coding & Engineering
 
@@ -75,7 +75,7 @@ Skill yang sudah dicek dan dinilai bagus, tapi **belum diinstal** di VM Finch. D
 | Paket | Skill | Deskripsi |
 | --- | --- | --- |
 | `design-dna` (zanwei) | 1 skill Design DNA + script pengukuran warna | Mengubah screenshot/URL website referensi jadi profil "Design DNA" JSON, lalu generate UI baru dari profil itu. Script `measure-colors.mjs`/`verify.mjs` ikut disimpan (sudah dicek, matematika warna murni). Disimpan 28 Nov 2026. |
-| `impeccable` (pbakaus) | 1 skill desain (24 command + detector 62 aturan anti-pattern AI slop) | Mengkritik dan menyempurnakan desain — "design vocabulary" untuk coding agent. Disimpan 28 Nov 2026. |
+| `impeccable` (pbakaus) | 1 skill desain (24 command + detector 62 aturan anti-pattern AI slop) | Mengkritik dan menyempurnakan desain — "design vocabulary" untuk coding agent. Disimpan 28 Nov 2026. ✅ **Terinstal 29 Nov 2026** (salinan resmi untuk Muse, tanpa design hook; telemetri off). |
 
 #### Video, Animasi & Media
 
@@ -131,6 +131,8 @@ Skill yang sudah dicek dan dinilai bagus, tapi **belum diinstal** di VM Finch. D
 | `wayfinder` | Merencanakan pekerjaan besar yang tidak muat dalam satu sesi sebagai peta tiket keputusan, lalu menyelesaikannya satu per satu sampai tujuan jelas. |
 | `vercel-react-best-practices` | Panduan optimasi performa React dan Next.js dari tim engineering Vercel untuk menulis, meninjau, atau merombak kode. |
 
+Plus 13 skill Three.js (`threejs-fundamentals`, `threejs-geometry`, `threejs-materials`, `threejs-lighting`, `threejs-textures`, `threejs-animation`, `threejs-loaders`, `threejs-shaders`, `threejs-postprocessing`, `threejs-interaction`, `threejs-performance`, `threejs-react-three-fiber`, `threejs-asset-pipeline`) — terinstal 29 Nov 2026, folder masih di `00-belum-diinstal/threejs-skills/`.
+
 ### 03 — Dokumen & Akademik
 
 | Skill | Deskripsi |
@@ -163,6 +165,8 @@ Skill yang sudah dicek dan dinilai bagus, tapi **belum diinstal** di VM Finch. D
 | --- | --- |
 | `ui-ux-pro-max` | Kecerdasan desain UI/UX untuk web, mobile, dan desktop — mendesain, meninjau, atau memperbaiki antarmuka, termasuk design system dan aksesibilitas. |
 | `frontend-design` | Panduan desain visual yang khas dan disengaja saat membangun atau merombak UI — arah estetika, tipografi, dan pilihan yang tidak terasa seperti template. |
+
+Plus `impeccable` — mengkritik dan menyempurnakan desain (24 command + detector 62 aturan anti-pattern AI slop); terinstal 29 Nov 2026, folder masih di `00-belum-diinstal/impeccable/`.
 
 ### 06 — Riset & Pencarian Web
 
@@ -205,7 +209,7 @@ Skill yang sudah dicek dan dinilai bagus, tapi **belum diinstal** di VM Finch. D
 koleksi-skill/
 ├── README.md
 ├── .gitignore
-├── 00-belum-diinstal/           (arsip: Three.js, GSAP, Design DNA, Motion Design, Genjutsu, Modern Web Guidance, Agent Skills Addy Osmani, Impeccable)
+├── 00-belum-diinstal/           (arsip + 14 skill terinstal: Three.js & Impeccable)
 ├── 01-video-animasi-media/      (19 skill: 13 terinstal + 6 arsip)
 ├── 02-coding-engineering/       (19 skill)
 ├── 03-dokumen-akademik/         (8 skill)

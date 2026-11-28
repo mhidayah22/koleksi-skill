@@ -6,7 +6,7 @@ Arsip skill yang terinstall di VM Finch (komputer Finch), **bukan di PC Hidayah*
 
 ## Daftar Isi
 
-- [00 — Belum Diinstal (Arsip)](#00--belum-diinstal-arsip) (13 skill Three.js + 8 skill GSAP + Design DNA + Motion Design + Genjutsu + Modern Web Guidance + Agent Skills Addy Osmani, belum diinstal)
+- [00 — Belum Diinstal (Arsip)](#00--belum-diinstal-arsip) (13 skill Three.js + 8 skill GSAP + Design DNA + Motion Design + Genjutsu + Modern Web Guidance + Agent Skills Addy Osmani + Impeccable, belum diinstal)
 - [01 — Video, Animasi & Media](#01--video-animasi--media) (13 skill)
 - [02 — Coding & Engineering](#02--coding--engineering) (19 skill)
 - [03 — Dokumen & Akademik](#03--dokumen--akademik) (8 skill)
@@ -154,7 +154,7 @@ Skill yang sudah dicek dan dinilai bagus, tapi **belum diinstal** di VM Finch. D
 koleksi-skill/
 ├── README.md
 ├── .gitignore
-├── 00-belum-diinstal/           (arsip: Three.js, GSAP, Design DNA, Motion Design, Genjutsu, Modern Web Guidance, Agent Skills Addy Osmani)
+├── 00-belum-diinstal/           (arsip: Three.js, GSAP, Design DNA, Motion Design, Genjutsu, Modern Web Guidance, Agent Skills Addy Osmani, Impeccable)
 ├── 01-video-animasi-media/      (13 skill)
 ├── 02-coding-engineering/       (19 skill)
 ├── 03-dokumen-akademik/         (8 skill)

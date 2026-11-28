@@ -1,6 +1,6 @@
 # 06 — Riset & Pencarian Web
 
-Kategori ini berisi skill untuk riset dan pencarian: dari pencarian cepat sampai riset mendalam dengan banyak sumber dan laporan yang dikutip lengkap. Total **5 skill**.
+Kategori ini berisi skill untuk riset dan pencarian: dari pencarian cepat sampai riset mendalam dengan banyak sumber dan laporan yang dikutip lengkap. Total **6 skill**.
 
 | Skill | Deskripsi |
 | --- | --- |
@@ -9,3 +9,4 @@ Kategori ini berisi skill untuk riset dan pencarian: dari pencarian cepat sampai
 | `firecrawl-deep-research` | Menghasilkan laporan analitis yang intens dan dikutip lengkap — ringkasan eksekutif, temuan multi-sudut, pandangan kontra, dan sumber — untuk topik kompleks. |
 | `tavily-research` | Meneliti topik secara mendalam dengan Tavily, mengumpulkan dan menimbang banyak sumber untuk menganalisis pasar, kebijakan, teknologi, atau tren. |
 | `find-skills` | Membantu menemukan dan memasang skill agent lain saat pengguna bertanya "bagaimana cara X" atau ingin menambah kemampuan. |
+| `agent-reach` | Router pencarian & pembaca internet multi-platform (14+ platform: GitHub, YouTube, Bilibili, V2EX, web, plus opsional X, Reddit, Xiaohongshu, dll) — gratis di channel default tanpa API key; butuh CLI `agent-reach` terinstall (via uv) dan `agent-reach setup`. |

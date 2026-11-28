@@ -2,7 +2,7 @@
 
 Arsip skill yang terinstall di VM Finch (komputer Finch), **bukan di PC Hidayah**. Repo ini dibuat 28 November 2026 sebagai cadangan dan katalog skill-skill yang dipakai Finch sehari-hari — supaya bisa dilihat, dicari, dan dipasang ulang kapan saja.
 
-**Total: 63 skill**, dikelompokkan ke dalam 10 kategori berdasarkan fungsinya. Tiap skill disimpan utuh di dalam folder kategorinya, lengkap dengan `SKILL.md` dan file pendukungnya.
+**Total: 64 skill**, dikelompokkan ke dalam 10 kategori berdasarkan fungsinya. Tiap skill disimpan utuh di dalam folder kategorinya, lengkap dengan `SKILL.md` dan file pendukungnya.
 
 ## Daftar Isi
 
@@ -12,7 +12,7 @@ Arsip skill yang terinstall di VM Finch (komputer Finch), **bukan di PC Hidayah*
 - [03 — Dokumen & Akademik](#03--dokumen--akademik) (8 skill)
 - [04 — Marketing & Konten](#04--marketing--konten) (7 skill)
 - [05 — Desain UI/UX](#05--desain-uiux) (2 skill)
-- [06 — Riset & Pencarian Web](#06--riset--pencarian-web) (5 skill)
+- [06 — Riset & Pencarian Web](#06--riset--pencarian-web) (6 skill)
 - [07 — Browser & Otomasi](#07--browser--otomasi) (1 skill)
 - [08 — Catur](#08--catur) (2 skill)
 - [09 — Make.fun](#09--makefun) (3 skill)
@@ -117,6 +117,7 @@ Skill yang sudah dicek dan dinilai bagus, tapi **belum diinstal** di VM Finch. D
 | `firecrawl-deep-research` | Menghasilkan laporan analitis yang intens dan dikutip lengkap — ringkasan eksekutif, temuan multi-sudut, pandangan kontra, dan sumber — untuk topik kompleks. |
 | `tavily-research` | Meneliti topik secara mendalam dengan Tavily, mengumpulkan dan menimbang banyak sumber untuk menganalisis pasar, kebijakan, teknologi, atau tren. |
 | `find-skills` | Membantu menemukan dan memasang skill agent lain saat pengguna bertanya "bagaimana cara X" atau ingin menambah kemampuan. |
+| `agent-reach` | Router pencarian & pembaca internet multi-platform (14+ platform: GitHub, YouTube, Bilibili, V2EX, web, plus opsional X, Reddit, Xiaohongshu, dll) — gratis di channel default tanpa API key; butuh CLI `agent-reach` terinstall (via uv) dan `agent-reach setup`. |
 
 ### 07 — Browser & Otomasi
 
@@ -159,7 +160,7 @@ koleksi-skill/
 ├── 03-dokumen-akademik/         (8 skill)
 ├── 04-marketing-konten/         (7 skill)
 ├── 05-desain-ui-ux/             (2 skill)
-├── 06-riset-pencarian-web/      (5 skill)
+├── 06-riset-pencarian-web/      (6 skill)
 ├── 07-browser-otomasi/          (1 skill)
 ├── 08-catur/                    (2 skill)
 ├── 09-make-fun/                 (3 skill)

@@ -1,0 +1,21 @@
+name: coursework_lecturer_method
+title: Jawaban Tugas Kuliah Mengikuti Metode Dosen
+description: Jawab soal tugas kuliah dengan mengikuti metode dosen dari materi yang diberikan sebelum menghitung angka apa pun.
+category: Learning and customization
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Coursework answers in the window are delivered without a rebuild caused by method drift against the lecturer material, and without a user correction for using a different method than the lecturer's.
+    window_days: 30
+  rationale: The AKL I Persekutuan PDF was rebuilt three times for method drift against Bu Cyntia Pertemuan 3 material, with user corrections recorded as 3017e490 and f0b1271c, before reaching the final figures of 77.52M and 112.48M awal, 79.99M and 110.01M akhir, and 78.09M and 111.91M rata-rata. The alignment synthesis states the method must be checked against the lecturer material before any number is computed. Existing writing skills (indonesian-academic-writing, naskah-id) cover prose and citation, not numeric method fidelity for coursework, and both are unmanaged by this loop, so a new managed skill is the fix. The batch-7 push-approval expiry finding was not proposed because the managed makefun_submission_preflight skill already covers completing preparation before approval and is still inside its measurement window until 2026-12-25. Only one managed skill is active, so no consolidation is due.
+  review_after: 2026-12-27T03:07:02.593355+00:00
+  evidence_handles:
+  - 3017e490
+  - f0b1271c
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+  needs_review: false
+  reviewed_at: 2026-11-27T03:07:02.593355+00:00
+  run_id: sirun_6d774c6d316644e399a9d7d47487df3a

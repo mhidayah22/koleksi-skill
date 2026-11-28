@@ -1,6 +1,6 @@
 # 04 — Marketing & Konten
 
-Kategori ini berisi skill untuk pemasaran dan konten: copywriting, optimasi konversi, SEO, media sosial, strategi konten, analitik, dan psikologi pemasaran. Total **7 skill**.
+Kategori ini berisi skill untuk pemasaran dan konten: copywriting, optimasi konversi, SEO, media sosial, strategi konten, analitik, dan psikologi pemasaran. Total **8 skill**.
 
 | Skill | Deskripsi |
 | --- | --- |
@@ -11,3 +11,4 @@ Kategori ini berisi skill untuk pemasaran dan konten: copywriting, optimasi konv
 | `content-strategy` | Merencanakan konten — klaster topik, kalender editorial, dan roadmap yang terikat ke pelanggan dan tujuan bisnis. |
 | `analytics` | Menyusun atau mengaudit analitik — tracking plan, GA4, GTM, Mixpanel, PostHog, UTM — dan memastikan angka dihitung dengan benar. |
 | `marketing-psychology` | Menerapkan psikologi ke pemasaran — bias, model mental, anchoring, social proof — dan menilai apakah taktik persuasi itu jujur. |
+| `ai-digital-creator-partner` | Partner kerja kreator digital: Creative Strategist, AI Video Director, Content Researcher, dan Growth Manager — ide, hook, storytelling, riset tren, prompt video, kalender konten, QC sebelum posting (READY / REVISION / REWORK), dan analisis performa. Skill custom buatan Finch dari PDF "AI Digital Creator Partner" (28 Nov 2026). |

@@ -2,7 +2,7 @@
 
 Arsip skill yang terinstall di VM Finch (komputer Finch), **bukan di PC Hidayah**. Repo ini dibuat 28 November 2026 sebagai cadangan dan katalog skill-skill yang dipakai Finch sehari-hari — supaya bisa dilihat, dicari, dan dipasang ulang kapan saja.
 
-**Total: 64 skill**, dikelompokkan ke dalam 10 kategori berdasarkan fungsinya. Tiap skill disimpan utuh di dalam folder kategorinya, lengkap dengan `SKILL.md` dan file pendukungnya.
+**Total: 65 skill**, dikelompokkan ke dalam 10 kategori berdasarkan fungsinya. Tiap skill disimpan utuh di dalam folder kategorinya, lengkap dengan `SKILL.md` dan file pendukungnya.
 
 ## Daftar Isi
 
@@ -10,7 +10,7 @@ Arsip skill yang terinstall di VM Finch (komputer Finch), **bukan di PC Hidayah*
 - [01 — Video, Animasi & Media](#01--video-animasi--media) (13 skill)
 - [02 — Coding & Engineering](#02--coding--engineering) (19 skill)
 - [03 — Dokumen & Akademik](#03--dokumen--akademik) (8 skill)
-- [04 — Marketing & Konten](#04--marketing--konten) (7 skill)
+- [04 — Marketing & Konten](#04--marketing--konten) (8 skill)
 - [05 — Desain UI/UX](#05--desain-uiux) (2 skill)
 - [06 — Riset & Pencarian Web](#06--riset--pencarian-web) (6 skill)
 - [07 — Browser & Otomasi](#07--browser--otomasi) (1 skill)
@@ -100,6 +100,7 @@ Skill yang sudah dicek dan dinilai bagus, tapi **belum diinstal** di VM Finch. D
 | `content-strategy` | Merencanakan konten — klaster topik, kalender editorial, dan roadmap yang terikat ke pelanggan dan tujuan bisnis. |
 | `analytics` | Menyusun atau mengaudit analitik — tracking plan, GA4, GTM, Mixpanel, PostHog, UTM — dan memastikan angka dihitung dengan benar. |
 | `marketing-psychology` | Menerapkan psikologi ke pemasaran — bias, model mental, anchoring, social proof — dan menilai apakah taktik persuasi itu jujur. |
+| `ai-digital-creator-partner` | Partner kerja kreator digital: Creative Strategist, AI Video Director, Content Researcher, dan Growth Manager — ide, hook, storytelling, riset tren, prompt video, kalender konten, QC sebelum posting (READY / REVISION / REWORK), dan analisis performa. Skill custom buatan Finch dari PDF "AI Digital Creator Partner" (28 Nov 2026). |
 
 ### 05 — Desain UI/UX
 
@@ -158,7 +159,7 @@ koleksi-skill/
 ├── 01-video-animasi-media/      (13 skill)
 ├── 02-coding-engineering/       (19 skill)
 ├── 03-dokumen-akademik/         (8 skill)
-├── 04-marketing-konten/         (7 skill)
+├── 04-marketing-konten/         (8 skill)
 ├── 05-desain-ui-ux/             (2 skill)
 ├── 06-riset-pencarian-web/      (6 skill)
 ├── 07-browser-otomasi/          (1 skill)

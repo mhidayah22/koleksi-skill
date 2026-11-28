@@ -1,0 +1,20 @@
+name: makefun_submission_preflight
+title: Make.fun Submission Preflight
+description: Pass make.fun kit checks on the first attempt by running a preflight checklist before bundling and submitting.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 01a21074-1dc9-7339-ba84-34f28728b6b1
+  - 01a2107e-5bf8-74b2-87a8-95469f4fe133
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: No kit check fails on priced usage for zero usage rows after priced work in the same session.
+    window_days: 30
+  needs_review: false
+  rationale: Kit checks repeatedly failed 13 of 14 on thinking_priced with zero usage rows, because usage rows are written only after the agent message is sent. Each case was fixed only by ending the turn, then re-bundling in the next turn. The current skill tells the agent to re-run the lookup in the same session, which repeats the failing loop.
+  review_after: 2026-12-25T02:54:07.528889+00:00
+  reviewed_at: 2026-11-25T02:54:07.528889+00:00
+  run_id: sirun_3c07ef62b17d47c8bea3c568f0f5abdd

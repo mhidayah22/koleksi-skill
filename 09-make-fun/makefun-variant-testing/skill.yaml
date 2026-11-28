@@ -1,0 +1,5 @@
+name: "makefun_variant_testing"
+title: "Make.fun Variant Testing"
+description: "Win more make.fun bounties: generate 5-8 variants per bounty, judge them pairwise with a written rubric, iterate within quota, and use the matching installed skill for each bounty type."
+category: "Work and knowledge"
+include_in_prompt: true

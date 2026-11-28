@@ -7,6 +7,10 @@ Folder ini berisi skill-skill yang **sudah dicek dan dinilai bagus, tapi belum d
 | Paket | Skill | Sumber | Status |
 | --- | --- | --- | --- |
 | `threejs-skills` | 13 skill Three.js | [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills) (MIT, 4.337 stars) | Belum diinstal, disimpan 28 Nov 2026 |
+| `gsap-skills` | 8 skill GSAP | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) (MIT, 19.052 stars) | Belum diinstal, disimpan 28 Nov 2026 |
+| `design-dna` | 1 skill Design DNA (+ script pengukuran warna) | [zanwei/design-dna](https://github.com/zanwei/design-dna) (MIT, ~2.200 stars) | Belum diinstal, disimpan 28 Nov 2026 |
+| `motion-design-skill` | 1 skill Motion Design | [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) (MIT) | Belum diinstal, disimpan 28 Nov 2026 |
+| `genjutsu` | 3 skill (cast, paint, bunshin) + 15 modul `_jutsu` | [AThevon/genjutsu](https://github.com/AThevon/genjutsu) (MIT, ~890 stars) | Belum diinstal, disimpan 28 Nov 2026 |
 
 ## Cara install nanti
 

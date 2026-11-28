@@ -6,7 +6,7 @@ Arsip skill yang terinstall di VM Finch (komputer Finch), **bukan di PC Hidayah*
 
 ## Daftar Isi
 
-- [00 — Belum Diinstal (Arsip)](#00--belum-diinstal-arsip) (13 skill Three.js, belum diinstal)
+- [00 — Belum Diinstal (Arsip)](#00--belum-diinstal-arsip) (13 skill Three.js + 8 skill GSAP + Design DNA + Motion Design + Genjutsu, belum diinstal)
 - [01 — Video, Animasi & Media](#01--video-animasi--media) (13 skill)
 - [02 — Coding & Engineering](#02--coding--engineering) (19 skill)
 - [03 — Dokumen & Akademik](#03--dokumen--akademik) (8 skill)
@@ -27,6 +27,10 @@ Skill yang sudah dicek dan dinilai bagus, tapi **belum diinstal** di VM Finch. D
 | Paket | Skill | Deskripsi |
 | --- | --- | --- |
 | `threejs-skills` (CloudAI-X) | 13 skill Three.js (r186) | Scene, geometri, material, lighting, tekstur, animasi, loader glTF, shader, postprocessing, interaksi, performa, React Three Fiber, dan asset pipeline. Disimpan 28 Nov 2026, install pas butuh. |
+| `gsap-skills` (GreenSock) | 8 skill GSAP | Core, timeline, ScrollTrigger, plugins, utils, React, performa 60fps, dan frameworks. Disimpan 28 Nov 2026, install pas butuh. |
+| `design-dna` (zanwei) | 1 skill Design DNA + script pengukuran warna | Mengubah screenshot/URL website referensi jadi profil "Design DNA" JSON, lalu generate UI baru dari profil itu. Script `measure-colors.mjs`/`verify.mjs` ikut disimpan (sudah dicek, matematika warna murni). Disimpan 28 Nov 2026. |
+| `motion-design-skill` (LottieFiles) | 1 skill Motion Design | Prinsip motion design universal: WHY/WHAT/HOW, checklist 8 langkah, 4 archetype (Playful, Premium, Corporate, Energetic), tabel durasi & easing. Disimpan 28 Nov 2026. |
+| `genjutsu` (AThevon) | 3 skill (cast, paint, bunshin) + 15 modul `_jutsu` | Animasikan satu interface, desain keseluruhan tampilan produk, atau bangun satu website penuh. Catatan: dites hanya di Claude Code, install resmi lewat genjutsu.athevon.dev, biaya token ~4x run biasa. Disimpan 28 Nov 2026. |
 
 ### 01 — Video, Animasi & Media
 
@@ -147,6 +151,7 @@ Skill yang sudah dicek dan dinilai bagus, tapi **belum diinstal** di VM Finch. D
 koleksi-skill/
 ├── README.md
 ├── .gitignore
+├── 00-belum-diinstal/           (arsip: Three.js, GSAP, Design DNA, Motion Design, Genjutsu)
 ├── 01-video-animasi-media/      (13 skill)
 ├── 02-coding-engineering/       (19 skill)
 ├── 03-dokumen-akademik/         (8 skill)

@@ -58,6 +58,12 @@ Skill: `gsap-core`, `gsap-timeline`, `gsap-scrolltrigger`, `gsap-plugins`, `gsap
 
 [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) (MIT). Prinsip motion design universal: WHY/WHAT/HOW, checklist 8 langkah, 4 archetype (Playful, Premium, Corporate, Energetic), tabel durasi & easing.
 
+### [storytelling-animation](storytelling-animation/) — 7 skill animasi storytelling vektor (pipeline lengkap)
+
+[Paldom/storytelling-animation](https://github.com/Paldom/storytelling-animation) (MIT, Copyright (c) 2026 Paldom). Brief tertulis jadi video animasi vektor yang halus (mesin Remotion, target LinkedIn/PowerPoint) dengan gate verifikasi di tiap tahap: storyboard → aset → layout → motion → export → QA.
+
+Skill: `storytelling-animation` (orchestrator), `animation-storyboard`, `vector-asset-sourcing`, `vector-scene-layout`, `smooth-motion-choreography`, `animation-export-presets`, `animation-frame-qa`. Butuh Node 18+, ffmpeg/ffprobe, Python 3.10+; 9 script Python di dalamnya sudah dibaca dan bersih (cek 29 Nov 2026).
+
 ## Catatan duplikat
 
 Bila dua skill fungsinya tumpang-tindih, dahulukan yang terinstal — lihat tabel "Preferensi Bila Ada Duplikat" di [README utama](../README.md#preferensi-bila-ada-duplikat). Yang di kolom "Cadangan" tetap disimpan sebagai arsip, jangan dihapus.

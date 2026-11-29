@@ -2,11 +2,11 @@
 
 Arsip skill yang terinstall di VM Finch (komputer Finch), **bukan di PC Hidayah**. Repo ini dibuat 28 November 2026 sebagai cadangan dan katalog skill-skill yang dipakai Finch sehari-hari — supaya bisa dilihat, dicari, dan dipasang ulang kapan saja.
 
-**Total: 78 skill terinstal**, dikelompokkan ke dalam 9 kategori berdasarkan fungsinya. Selain itu ada **76 skill arsip yang belum diinstal**: 58 di `00-belum-diinstal` dan 18 yang langsung disimpan di folder fungsinya (29 Nov 2026). Tiap skill disimpan utuh di dalam folder kategorinya, lengkap dengan `SKILL.md` dan file pendukungnya.
+**Total: 78 skill terinstal**, dikelompokkan ke dalam 9 kategori berdasarkan fungsinya. Selain itu ada **83 skill arsip yang belum diinstal**: 65 di `00-belum-diinstal` dan 18 yang langsung disimpan di folder fungsinya (29 Nov 2026). Tiap skill disimpan utuh di dalam folder kategorinya, lengkap dengan `SKILL.md` dan file pendukungnya.
 
 ## Preferensi Bila Ada Duplikat
 
-Repo ini berisi 154 file `SKILL.md`: 78 skill terinstal (64 di folder kategori + 14 di `00-belum-diinstal`: 13 Three.js + Impeccable) + 58 skill arsip di `00-belum-diinstal` + 18 skill arsip di folder fungsi (`faster-whisper`, `auto-editor` 5, `moviepy`, `piper`, `openverse`, `blender` di 01; `chrome-devtools-mcp` 8 di 07). Beberapa skill fungsinya tumpang-tindih. Bila dua skill bisa dipakai untuk pekerjaan yang sama, dahulukan yang di kolom "Dipakai duluan" — yang di kolom "Cadangan" tetap disimpan sebagai arsip, jangan dihapus.
+Repo ini berisi 161 file `SKILL.md`: 78 skill terinstal (64 di folder kategori + 14 di `00-belum-diinstal`: 13 Three.js + Impeccable) + 65 skill arsip di `00-belum-diinstal` + 18 skill arsip di folder fungsi (`faster-whisper`, `auto-editor` 5, `moviepy`, `piper`, `openverse`, `blender` di 01; `chrome-devtools-mcp` 8 di 07). Beberapa skill fungsinya tumpang-tindih. Bila dua skill bisa dipakai untuk pekerjaan yang sama, dahulukan yang di kolom "Dipakai duluan" — yang di kolom "Cadangan" tetap disimpan sebagai arsip, jangan dihapus.
 
 ### Nama sama persis
 
@@ -38,7 +38,7 @@ Catatan: GSAP (9 skill), Three.js (13 skill), dan Remotion (6 skill) bukan dupli
 
 - [Preferensi Bila Ada Duplikat](#preferensi-bila-ada-duplikat) (baca dulu bila dua skill tumpang-tindih)
 
-- [00 — Belum Diinstal (Arsip)](#00--belum-diinstal-arsip) (GSAP + Design DNA + Motion Design + Genjutsu + Modern Web Guidance + Agent Skills Addy Osmani, belum diinstal; Three.js & Impeccable sudah terinstal 29 Nov 2026)
+- [00 — Belum Diinstal (Arsip)](#00--belum-diinstal-arsip) (GSAP + Design DNA + Motion Design + Storytelling Animation + Genjutsu + Modern Web Guidance + Agent Skills Addy Osmani, belum diinstal; Three.js & Impeccable sudah terinstal 29 Nov 2026)
 - [01 — Video, Animasi & Media](#01--video-animasi--media) (19 skill: 13 terinstal + 6 arsip)
 - [02 — Coding & Engineering](#02--coding--engineering) (19 skill)
 - [03 — Dokumen & Akademik](#03--dokumen--akademik) (8 skill)
@@ -82,6 +82,7 @@ Skill yang sudah dicek dan dinilai bagus, tapi **belum diinstal** di VM Finch. D
 | Paket | Skill | Deskripsi |
 | --- | --- | --- |
 | `motion-design-skill` (LottieFiles) | 1 skill Motion Design | Prinsip motion design universal: WHY/WHAT/HOW, checklist 8 langkah, 4 archetype (Playful, Premium, Corporate, Energetic), tabel durasi & easing. Disimpan 28 Nov 2026. |
+| `storytelling-animation` (Paldom) | 7 skill animasi storytelling vektor (pipeline lengkap) | Brief jadi video animasi vektor (Remotion, target LinkedIn/PowerPoint) dengan gate verifikasi tiap tahap: storyboard, aset, layout, motion, export, QA. Butuh Node 18+, ffmpeg/ffprobe, Python 3.10+. Disimpan 29 Nov 2026. |
 
 ### 01 — Video, Animasi & Media
 

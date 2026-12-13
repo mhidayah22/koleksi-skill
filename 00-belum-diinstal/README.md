@@ -64,6 +64,10 @@ Skill: `gsap-core`, `gsap-timeline`, `gsap-scrolltrigger`, `gsap-plugins`, `gsap
 
 Skill: `storytelling-animation` (orchestrator), `animation-storyboard`, `vector-asset-sourcing`, `vector-scene-layout`, `smooth-motion-choreography`, `animation-export-presets`, `animation-frame-qa`. Butuh Node 18+, ffmpeg/ffprobe, Python 3.10+; 9 script Python di dalamnya sudah dibaca dan bersih (cek 29 Nov 2026).
 
+### [motion-format-saddam](motion-format-saddam/) — 1 skill motion graphic dari chat (gratis, Edge-TTS)
+
+[indham2119/motion-format-saddam](https://github.com/indham2119/motion-format-saddam) (MIT, v2.4.1, 0 stars saat diaudit). Ide → naskah → VO Edge-TTS → animasi HTML/SVG → render Playwright+FFmpeg → MP4 9:16/16:9, 10 preset gaya, peta Natural Earth, slide Sumber wajib. Audit baca-saja 13 Des 2026: bersih dari malware/eksfiltrasi; risiko wajar di `setup.sh` (sudo/pip tanpa pin) dan Chromium `--no-sandbox` — detail di `motion-format-saddam/CATATAN-ARSIP.md`. Aset MP4/PNG contoh tidak ikut diarsipkan.
+
 ## Catatan duplikat
 
 Bila dua skill fungsinya tumpang-tindih, dahulukan yang terinstal — lihat tabel "Preferensi Bila Ada Duplikat" di [README utama](../README.md#preferensi-bila-ada-duplikat). Yang di kolom "Cadangan" tetap disimpan sebagai arsip, jangan dihapus.
